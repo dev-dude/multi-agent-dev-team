@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Agent Dev Team"
+  short_description: "Architect, product, ux designer, engineering team and google search expert"
+  default_prompt: "Use $multi-agent-dev-team to plan and build this feature with architect, product, ux designer, backend, frontend, and google search expert roles."
